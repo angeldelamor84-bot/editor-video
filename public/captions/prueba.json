@@ -1,0 +1,100 @@
+[
+  {
+    "text": "¡Hola!",
+    "startMs": 0,
+    "endMs": 740,
+    "timestampMs": 0,
+    "confidence": 0.162856
+  },
+  {
+    "text": " Esta",
+    "startMs": 740,
+    "endMs": 900,
+    "timestampMs": 1100,
+    "confidence": 0.716333
+  },
+  {
+    "text": " casa",
+    "startMs": 900,
+    "endMs": 1260,
+    "timestampMs": 1500,
+    "confidence": 0.995843
+  },
+  {
+    "text": " tiene",
+    "startMs": 1260,
+    "endMs": 1730,
+    "timestampMs": 1880,
+    "confidence": 0.989866
+  },
+  {
+    "text": " tres",
+    "startMs": 1730,
+    "endMs": 2110,
+    "timestampMs": 2300,
+    "confidence": 0.62259
+  },
+  {
+    "text": " recámaras,",
+    "startMs": 2110,
+    "endMs": 3240,
+    "timestampMs": 2620,
+    "confidence": 0.970297
+  },
+  {
+    "text": " jardín",
+    "startMs": 3240,
+    "endMs": 3750,
+    "timestampMs": 3580,
+    "confidence": 0.959063
+  },
+  {
+    "text": " y",
+    "startMs": 3750,
+    "endMs": 3820,
+    "timestampMs": 3780,
+    "confidence": 0.93033
+  },
+  {
+    "text": " una",
+    "startMs": 3820,
+    "endMs": 4030,
+    "timestampMs": 4080,
+    "confidence": 0.984855
+  },
+  {
+    "text": " vista",
+    "startMs": 4030,
+    "endMs": 4410,
+    "timestampMs": 4360,
+    "confidence": 0.994364
+  },
+  {
+    "text": " increíble.",
+    "startMs": 4410,
+    "endMs": 5440,
+    "timestampMs": 5040,
+    "confidence": 0.975175
+  },
+  {
+    "text": " ¡Escríbeme",
+    "startMs": 5440,
+    "endMs": 6160,
+    "timestampMs": 5760,
+    "confidence": 0.65669
+  },
+  {
+    "text": " por",
+    "startMs": 6160,
+    "endMs": 6340,
+    "timestampMs": 6460,
+    "confidence": 0.995144
+  },
+  {
+    "text": " WhatsApp!",
+    "startMs": 6340,
+    "endMs": 7080,
+    "timestampMs": 7000,
+    "confidence": 0.684101
+  }
+]
